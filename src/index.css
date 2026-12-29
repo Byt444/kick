@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Naveid Arabic DEMO";
+  src:
+    local("Naveid Arabic DEMO"),
+    local("Naveid Arabic DEMO Regular"),
+    local("NaveidArabicDEMO-Regular"),
+    local("NaveidArabicDEMO"),
+    local("Naveid Arabic"),
+    url("/fonts/NaveidArabicDEMO.woff2") format("woff2"),
+    url("/fonts/NaveidArabicDEMO.ttf") format("truetype"),
+    url("/fonts/NaveidArabicDEMO.otf") format("opentype"),
+    url("/fonts/Naveid%20Arabic%20DEMO.ttf") format("truetype"),
+    url("/fonts/Naveid%20Arabic%20DEMO.otf") format("opentype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Naveid Arabic DEMO", "Noto Kufi Arabic", "IBM Plex Sans Arabic", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-obsidian: #0C0B0A;
+  --color-surface: #161412;
+  --color-surface-elevated: #1E1B18;
+  --color-border-hairline: #2E2822;
+  --color-brand: #D4A373;
+  --color-brand-hover: #E5BC92;
+  --color-brand-deep: #8C6239;
+}
+
+@layer base {
+  html {
+    background-color: #0C0B0A;
+    color: #F4EFE8;
+    font-family: var(--font-sans);
+    letter-spacing: 0.005em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0C0B0A;
+    background-image: radial-gradient(
+      ellipse 75% 38% at 50% 0%,
+      rgba(212, 163, 115, 0.055),
+      transparent 72%
+    );
+    background-attachment: fixed;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+  }
+
+  * {
+    border-color: #2E2822;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  table thead tr {
+    background-color: rgba(29, 25, 22, 0.72);
+  }
+
+  table thead th {
+    padding-inline: 0.75rem;
+    padding-block: 0.7rem;
+    color: #B6ACA0;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  table tbody td {
+    padding-inline: 0.75rem;
+  }
+
+  table tbody tr:nth-child(even) {
+    background-color: rgba(255, 248, 238, 0.018);
+  }
+
+  table tbody tr:hover {
+    background-color: rgba(212, 163, 115, 0.065) !important;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0C0B0A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #332C25;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #6B5540;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

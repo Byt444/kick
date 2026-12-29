@@ -1,0 +1,6 @@
+{
+  "name": "MANSOURKO CONTROL",
+  "description": "Professional Kick Stream Moderation, Monitoring, and Channel Management Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
